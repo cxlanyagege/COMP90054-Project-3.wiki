@@ -1,4 +1,4 @@
-# UoM COMP90054 Contest Project
+# UoM COMP90054 Contest Project - Azul
 
 This Wiki can be used as external documentation to the project.
 1. [Home and Introduction]()
