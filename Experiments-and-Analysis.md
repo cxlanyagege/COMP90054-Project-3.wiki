@@ -4,12 +4,12 @@ You can include screenshots of precompetition results and animated gifs, to show
 
 ## Experiments
 
-### Experiment 1 
+### Experiment 1 - Greedy vs MCTS
 
 
 ### Result
 
-### Experiment 2
+### Experiment 2 - Greedy vs Minimax
 
 ### Result
 
