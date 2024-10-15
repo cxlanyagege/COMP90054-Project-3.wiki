@@ -9,19 +9,29 @@ You can include screenshots of precompetition results and animated gifs, to show
 
 ### Result
 
-### Experiment 2 - Greedy vs Minimax
+### Experiment 2 - Greedy vs Minimax (only with alpha-beta pruning)
+
+
+### Result
+
+### Experiment 3 - Greedy vs Minimax (final)
+
+
+### Result
+
+### Experiment 4 - MCTS vs Minimax
 
 
 
 ### Result
 
-### Experiment 3 - MCTS vs Minimax
+### Experiment 5 - Minimax (only with alpha-beta pruning) vs Minimax (final)
 
 
 
 ### Result
 
-### Experiment 4 - Minimax (only with alpha-beta pruning) vs Minimax (final)
+### Experiment 6 - Minimax (final) in tournament
 
 
 
