@@ -1,5 +1,3 @@
-# References
-
 Some threshold depth values are inspired by the following research article:
 [https://domwil.co.uk/posts/azul-ai/](https://domwil.co.uk/posts/azul-ai/)
 

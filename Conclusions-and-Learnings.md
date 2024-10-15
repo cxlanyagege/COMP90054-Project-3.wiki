@@ -1,4 +1,4 @@
-### Justification for Selection of Minimax
+## Justification for Selection of Minimax
 
 Throughout the development process, we explored several decision-making approaches, including Greedy Search, Monte Carlo Tree Search (MCTS), and Minimax enhanced with Alpha-Beta pruning. Each approach had its strengths and limitations, which guided our final decision to adopt Minimax as the primary algorithm for the game.
 
@@ -8,7 +8,7 @@ Our exploration into MCTS introduced a level of adaptability and stochasticity t
 
 The Minimax approach, updated based on the greedy approach, provided a robust game-theoretic strategy. By simulating both the agent’s and the opponent’s actions, Minimax effectively explores future game states, ensuring that decisions are made considering both immediate and long-term consequences. By incorporating Alpha-Beta pruning, Minimax achieves considerable depth in its search tree, allowing the agent to assess a wide range of possibilities while maintaining computational efficiency. Using iterative deepening and dynamic depth adjustment further enhance its adaptability. Pruning irrelevant branches and adjusting depth based on time constraints dynamically ensure that Minimax efficiently navigates complex decision spaces within Azul’s round–based framework. Therefore, Minimax, with the best performance, is selected to be our final technique. 
 
-### Key Learnings
+## Key Learnings
 
 - Balancing Short-Term and Long-Term Gains: One of the critical insights gained was the trade-off between short-term computational efficiency and long-term strategic planning. Greedy Search prioritized speed, whereas MCTS offered longer-term strategies and Minimax well balanced both, demonstrating the importance of balancing between these approaches based on the stage of the game.
 
