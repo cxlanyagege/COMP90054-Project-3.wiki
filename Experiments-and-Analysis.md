@@ -1,32 +1,31 @@
 # Experiments and Analysis
 
-You can include screenshots of precompetition results and animated gifs, to showcase the evolution of your agents.
-
-## Experiments
+- Objective: evaluate and compare the performance of Greedy, MCTS, and Minimax agents in Azul
+- Methods: running three agents against each other 
 
 ### Experiment 1 - Greedy vs MCTS
 
-![Experiment 1 Result](img/GvsMCTS.png)
+<img src="img/GvsMCTS.png" alt="Experiment 1 Result" width="50%"/>
 
 ### Experiment 2 - Greedy vs Minimax (only with alpha-beta pruning)
 
-![Experiment 2 Result](img/GvsMinimaxI.png)
+<img src="img/GvsMinimaxI.png" alt="Experiment 2 Result" width="50%"/>
 
 ### Experiment 3 - Greedy vs Minimax (final)
 
-![Experiment 3 Result](img/GvsMinimaxF.png)
+<img src="img/GvsMinimaxF.png" alt="Experiment 3 Result" width="50%"/>
 
 ### Experiment 4 - MCTS vs Minimax
 
-![Experiment 4 Result](img/MCTSvsMinimaxF.png)
+<img src="img/MCTSvsMinimaxF.png" alt="Experiment 4 Result" width="50%"/>
 
 ### Experiment 5 - Minimax (only with alpha-beta pruning) vs Minimax (final)
 
-![Experiment 5 Result](img/MinimaxIvsMinimaxF.png)
+<img src="img/MinimaxIvsMinimaxF.png" alt="Experiment 5 Result" width="50%"/>
 
 ### Experiment 6 - Minimax (final) in tournament
 
-
+<img src="img/Tournament.png" alt="Experiment 6 Result" width="50%"/>
 
 
 ## Analysis
