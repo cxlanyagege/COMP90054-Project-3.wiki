@@ -17,4 +17,4 @@ This Wiki can be used as external documentation to the project.
 
 * Student 1's Full Name - Student email - UoM Student number
 * Student 2's Full Name - Student email - UoM Student number
-* Student 3's Full Name - Student email - UoM Student number
+* He Shen - heshen@student.unimelb.edu.au - 1297447
