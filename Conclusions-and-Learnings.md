@@ -1,6 +1,4 @@
-
-
-## Conclusions and Learnings
+# Conclusions and Learnings
 
 #### Justification for Selection of Minimax
 
