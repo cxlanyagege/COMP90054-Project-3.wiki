@@ -15,6 +15,6 @@ This Wiki can be used as external documentation to the project.
 
 ## Team Members
 
-* Student 1's Full Name - Student email - UoM Student number
-* Student 2's Full Name - Student email - UoM Student number
+* Cheng Qiu - cqqi1@student.unimelb.edu.au - 1269752
+* Glenna Guan - qggua@student.unimelb.edu.au - 1158849
 * He Shen - heshen@student.unimelb.edu.au - 1297447
