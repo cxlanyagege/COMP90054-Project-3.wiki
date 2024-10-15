@@ -1,6 +1,6 @@
-# AI Method 1 - Monte Carlo Tree Search (MCTS)
+# Monte Carlo Tree Search (MCTS)
 
-# Table of Contents
+## Table of Contents
   * [Motivation](#motivation)
   * [Application](#application)
   * [Solved challenges](#solved-challenges)
@@ -12,7 +12,6 @@
 ### Motivation  
 
 In this project, we also performed a MCTS-based approach as the second technique in order to enrich and further analyze the decision performance for Azul. One of the most contributive advantages to MCTS is that traditional search combines well with random simulation toward making more accurate decisions in uncertain game environments. The optimization of the tree path can be done after modifying the depth search and making use of the Upper Confidence Bound applied to Trees, UCT, that enables the algorithm to perform more simulations within the same time and thereby get improved results.
-
 
 [Back to top](#table-of-contents)
 
@@ -30,7 +29,6 @@ In addition, in order to find the best decision in a limited time, we use the UC
 
 [Back to top](#table-of-contents)
 
-
 ### Trade-offs  
 #### *Advantages*  
 
@@ -40,8 +38,6 @@ In addition, in order to find the best decision in a limited time, we use the UC
 
 - Flexibility of stochastic simulation: In simulation phase, MCTS can randomly select actions to simulate, and this randomness makes the algorithm perform well in complex and uncertain environments and adapt to different game changes.
 
-
-
 #### *Disadvantages*
 
 - Simulation dependent: The performance of MCTS depends on the number of simulations. When time is tight or the number of searches is insufficient, MCTS may not be able to find a good solution. Especially starting from the second action, the time limit is only for a second, the number of simulations is far from enough to cover the potential good moves.
@@ -49,7 +45,6 @@ In addition, in order to find the best decision in a limited time, we use the UC
 - Pure exploratory: While MCTS combines search and random simulation, it does not have the self-learning ability of some reinforcement algorithms to gradually improve strategy over the long game.
 
 - Uncertainty: MCTS relies on random simulations, which can result in different decision outcomes from each run. While it performs better on average, its randomness can somehow lead to unstable decisions.
-
 
 [Back to top](#table-of-contents)
 
@@ -60,6 +55,5 @@ In addition, in order to find the best decision in a limited time, we use the UC
 - Priority expansion of key nodes: When the time limit is short, a heuristic can be used to prioritize nodes, or directly expand those branches that have had higher returns in the past based on the results of the last round of search. This reduces the search for invalid branches and increases efficiency by focusing more computing resources on those parts that are likely to yield the best action.
 
 - Offline precomputation: Run the full MCTS search tree locally in advance, and take advantage of the already built tree directly during the actual game. In the real game, the existing tree can be directly queried based on the current game state and past actions to pick the best action.
-
 
 [Back to top](#table-of-contents)

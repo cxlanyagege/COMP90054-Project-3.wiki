@@ -1,6 +1,6 @@
-# AI Method 3 - Minimax (Game Theoretic)
+# Minimax (Game Theoretic)
 
-# Table of Contents
+## Table of Contents
   * [Motivation](#motivation)
   * [Application](#application)
   * [Solved challenges](#solved-challenges)
@@ -29,7 +29,6 @@ We also found out that the score-calculation functions provided in other files d
 
 [Back to top](#table-of-contents)
 
-
 ### Trade-offs  
 #### *Advantages*  
 
@@ -40,7 +39,6 @@ We also found out that the score-calculation functions provided in other files d
 - Alpha-Beta Pruning: this reduces the time complexity, enabling the agent to search deeper in the more useful branch of the decision tree by pruning irrelevant branches. 
 
 - Thorough and comprehensive evaluation function: taking into consideration the bonuses like completed rows, columns, and sets in the evaluation function helps improve the accuracy of our agent’s decisions. This is particularly helpful in scenarios where these bonuses could significantly affect the game’s outcome. 
-
 
 #### *Disadvantages*
 

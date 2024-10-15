@@ -1,5 +1,3 @@
-# Experiments and Analysis
-
 - Objective: evaluate and compare the performance of Greedy, MCTS, and Minimax agents in Azul
 - Methods: running three agents against each other 
 

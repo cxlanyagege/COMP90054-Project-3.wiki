@@ -1,6 +1,6 @@
-# AI Method 2 - Greedy Search Algorithm
+# Greedy Search Algorithm
 
-# Table of Contents
+## Table of Contents
   * [Motivation](#motivation)
   * [Application](#application)
   * [Solved challenges](#solved-challenges)
@@ -23,7 +23,6 @@ In every turn, we ran the Greedy algorithm to select an action that would give u
 One of the challenges for our computational overhead of the thinking time from MCTs, the Greedy algorithm was successful in solving that. Whilst implementing greedy algorithms to our model, the bonuses were not accounted for. Initially, the agent would make decisions solely based on placing tiles without considering potential bonuses. We improved the evaluation function to recognize and prioritize moves that could trigger these bonuses, ensuring that the agent did not miss opportunities that could significantly increase its score.
 
 [Back to top](#table-of-contents)
-
 
 ### Trade-offs  
 #### *Advantages*  
