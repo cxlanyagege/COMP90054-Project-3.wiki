@@ -13,7 +13,7 @@
 
 <img src="img/GvsMinimaxF.png" alt="Experiment 3 Result" width="50%"/>
 
-### Experiment 4 - MCTS vs Minimax
+### Experiment 4 - MCTS vs Minimax (final)
 
 <img src="img/MCTSvsMinimaxF.png" alt="Experiment 4 Result" width="50%"/>
 
