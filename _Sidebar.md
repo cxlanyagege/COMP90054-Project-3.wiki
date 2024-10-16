@@ -4,7 +4,7 @@
 
 2. [Problem Analysis](Problem-Analysis)
 
-    2.1 [Approach One] (AI-Method-1)
+    2.1 [Approach One](AI-Method-1)
 
     2.2 [Approach Two](AI-Method-2)
 
