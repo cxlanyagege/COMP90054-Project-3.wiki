@@ -1,5 +1,7 @@
 # UoM COMP90054 Contest Project - Azul
 
+![Azul](img/Azul.jpg)
+
 This Wiki can be used as external documentation to the project.
 
 1. [Home and Introduction](Home)
