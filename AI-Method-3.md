@@ -11,7 +11,7 @@
  
 ### Motivation  
 
-For this project, we chose to implement the Minimax algorithm enhanced with Alpha-Beta pruning, dynamic deepening, and actions preprocessing to improve computational efficiency and performance. The main reason for choosing this method is its ability to simulate optimal decision-making in a competitive environment, such as Azul, by considering both our own agent’s and the opponent’s actions. By including Alpha-Beta pruning, our program could explore fewer nodes in the game tree, running deeper simulations within the one-second time limit. This model was implemented on top of the greedy search algorithm (section 2.2) to evaluate its potential future improvements such as the opponent score consideration(Game Theoretic) & lookahead mechanism simulation (pruning).
+For this project, we also choose to implement the Minimax algorithm enhanced with Alpha-Beta pruning, dynamic deepening, and actions preprocessing to improve computational efficiency and performance. The main reason for choosing this method is its ability to simulate optimal decision-making in a competitive environment, such as Azul, by considering both our own agent’s and the opponent’s actions. By including Alpha-Beta pruning, our program could explore fewer nodes in the game tree, running deeper simulations within the one-second time limit. This model was implemented on top of the greedy search algorithm (section 2.2) to evaluate its potential future improvements such as the opponent score consideration(Game Theoretic) & lookahead mechanism simulation (pruning).
 
 [Back to top](#table-of-contents)
 
