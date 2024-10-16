@@ -23,9 +23,9 @@ We use the MCTS algorithm to pick up the best action for each round to play the 
 
 ### Solved Challenges
 
-One thing that needs to be considered is the balance of search depth and time constraints. Since MCTS requires simulation to evaluate the merits and demerits of each action, the balance between the number of simulations and the time limit is particularly important. Like Minimax, we set a parameter, SIMULATION_DEPTH, to control the maximum depth of each simulation, so as not to run infinite simulations out of time limits. 
+One thing that needs to be considered is the balance of search depth and time constraints. Since MCTS requires simulation to evaluate the merits and demerits of each action, the balance between the number of simulations and the time limit is particularly important. We have set a parameter, SIMULATION_DEPTH, to control the maximum depth of each simulation, so as not to run infinite simulations out of time limits. 
 
-In addition, in order to find the best decision in a limited time, we use the UCT formula in the selection phase to balance the exploration and development of nodes, so that the algorithm can quickly find a good path in a short time. We also used a similar evaluation function to Minimax, which calculated the current score difference between the player and the opponent. Finally, we will save the search tree from the first preprocessing so that it can be called directly in later actions when their time is more limited.
+In addition, in order to find the best decision in a limited time, we use the UCT formula in the selection phase to balance the exploration and development of nodes, so that the algorithm can quickly find a good path in a short time. We also used a simple evaluation function that calculated the current score difference between the player and the opponent. Finally, we will save the search tree from the first preprocessing so that it can be called directly in later actions when their time is more limited.
 
 [Back to top](#table-of-contents)
 
