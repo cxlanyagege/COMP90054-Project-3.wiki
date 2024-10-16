@@ -11,7 +11,7 @@
  
 ### Motivation  
 
-In this project, we also performed a MCTS-based approach as the second technique in order to enrich and further analyze the decision performance for Azul. One of the most contributive advantages to MCTS is that traditional search combines well with random simulation toward making more accurate decisions in uncertain game environments. The optimization of the tree path can be done after modifying the depth search and making use of the Upper Confidence Bound applied to Trees, UCT, that enables the algorithm to perform more simulations within the same time and thereby get improved results.
+In this project, we first performed a MCTS-based approach as the first technique in order to enrich and further analyze the decision performance for Azul. One of the most contributive advantages to MCTS is that traditional search combines well with random simulation toward making more accurate decisions in uncertain game environments. The optimization of the tree path can be done after modifying the depth search and making use of the Upper Confidence Bound applied to Trees, UCT, that enables the algorithm to perform more simulations within the same time and thereby get improved results.
 
 [Back to top](#table-of-contents)
 
