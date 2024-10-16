@@ -23,19 +23,9 @@
 
 ---
 
-### Experiment 3 - Greedy vs Minimax (final)
+### Experiment 3 - Minimax (only with alpha-beta pruning) vs **Minimax (with alpha-beta pruning & action pruning in prior)**
 
-<img src="img/GvsMinimaxF.png" alt="Experiment 3 Result" width="50%"/>
-
-#### Results：
-
-#### Analysis: 
-
----
-
-### Experiment 4 - MCTS vs Minimax (final)
-
-<img src="img/MCTSvsMinimaxF.png" alt="Experiment 4 Result" width="50%"/>
+<img src="img/MinimaxIvsMinimaxF.png" alt="Experiment 3 Result" width="50%"/>
 
 #### Results：
 
@@ -43,20 +33,25 @@
 
 ---
 
-### Experiment 5 - Minimax (only with alpha-beta pruning) vs **Minimax (final)**
+### Experiment 4 - Greedy vs Minimax (with alpha-beta pruning & action pruning in prior)
 
-<img src="img/MinimaxIvsMinimaxF.png" alt="Experiment 5 Result" width="50%"/>
+<img src="img/GvsMinimaxF.png" alt="Experiment 4 Result" width="50%"/>
 
 #### Results：
 
-#### Analysis: 
+---
+
+### Experiment 5 - MCTS vs Minimax (with alpha-beta pruning & action pruning in prior)
+
+<img src="img/MCTSvsMinimaxF.png" alt="Experiment 5 Result" width="50%"/>
+
+#### Results：
 
 ---
 
-### Experiment 6 - Minimax (final) in tournament
+### Tournaments - Minimax (with alpha-beta pruning & action pruning in prior)
 
 <img src="img/Tournament.png" alt="Experiment 6 Result" width="50%"/>
 
 #### Results：
 
-#### Analysis: 
