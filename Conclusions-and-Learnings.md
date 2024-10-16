@@ -2,7 +2,7 @@
 
 Throughout the development process, we explored several decision-making approaches, including Greedy Search, Monte Carlo Tree Search (MCTS), and Minimax enhanced with Alpha-Beta pruning. Each approach had its strengths and limitations, which guided our final decision to adopt Minimax as the primary algorithm for the game.
 
-The Greedy algorithm provided a simple and computationally efficient method for maximizing immediate gains, showcasing its effectiveness when strict computational limits exist. However, since it is not considering any long-term planning, it is vulnerable in scenarios that require forward-looking strategies. 
+The Greedy algorithm yielded a solution that was simple and computationally efficient, realizing maximum immediate gains. This is arguably effective in cases when strict computational limits apply. Being so, it does not consider any sort of long-term planning; hence, it may be vulnerable in scenarios which demand forward-looking strategies.
 
 Our exploration into MCTS introduced a level of adaptability and stochasticity that enhanced our agent’s performance in uncertain situations. The balance of exploration and exploitation provided better overall decision quality in many complex scenarios. However, it is highly dependent on the number of simulations, which is restricted by the time limit. 
 
@@ -10,10 +10,10 @@ The Minimax approach, updated based on the greedy approach, provided a robust ga
 
 ## Key Learnings
 
-- Balancing Short-Term and Long-Term Gains: One of the critical insights gained was the trade-off between short-term computational efficiency and long-term strategic planning. Greedy Search prioritized speed, whereas MCTS offered longer-term strategies and Minimax well balanced both, demonstrating the importance of balancing between these approaches based on the stage of the game.
+- Balancing Short-Term and Long-Term Gains: One of the critical insights gained was an understanding and realization of the trade-off between the demand for computational efficiency in the short term versus long-term strategic planning. While Greedy Search was speed-oriented, MCTS provided longer-term strategies, and Minimax balanced both quite well, showing the need to balance both based on the stage of the game.
 
-- Adaptability in Decision-Making: Both MCTS and dynamic depth adjustments in Minimax enabled the agent to handle different scenarios effectively, implying the importance of flexibility in strategic planning, especially under constraints such as limited time and unpredictable tile distributions.
+- Adaptability in Decision-Making: The application of MCTS and dynamic depth adjustments in Minimax allowed the agent to act properly in different situations, which at least assumed flexibility within strategic reasoning, especially under such limiting conditions as limited time and unpredictability of tile distribution.
 
-- Optimization Techniques for Efficiency: Implementing techniques like Alpha-Beta pruning and utilizing preprocessing time showed us how optimization can expand the effective depth of search. Learning to manage these optimizations under constraints effectively was crucial in Azul's complex state space.
+- Optimization Techniques for Efficiency: We have seen, from techniques like Alpha-Beta pruning to the use of preprocessing time, how optimization can increase the effective depth of search. Constrained optimization was a key ingredient in the complex state space of Azul.
 
-In conclusion, our exploration of Greedy, MCTS, and Minimax with Alpha-Beta pruning highlighted the critical balance between computational efficiency and strategic planning in game decision-making. While Greedy Search was fast but short-sighted, and MCTS with adaptability, Minimax provided the robust and optimal balance. Dynamic depth adjustments further enhanced efficiency. This project offered us key insights into balancing immediate and long-term strategies, optimizing performance under time constraints, and adapting to complex game dynamics.
+In conclusion, the important balance, which is the calculative efficiency versus confidence in planning a move in strategy, was amplified during the research of our study by Greedy, MCTS, and Minimax with Alpha-Beta pruning. Now, while the Greedy Search was fast but myopic and MCTS was adaptive, Minimax provided the optimal balance in a very robust manner. Dynamic depth adjustments went on further to enhance efficiency. The key insights this project provided to us included immediate strategy balancing with long-term strategy, optimizing performance under time constraints, and adapting to complex game dynamics. 
