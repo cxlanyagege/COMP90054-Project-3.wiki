@@ -33,13 +33,15 @@
 
 ---
 
+### Confirmation of final result
+
+Below are confirmations of the final Minimax (with alpha-beta pruning & action pruning in prior), providing evidence that each iteration was not merely intended to address the previous change.
+
 ### Experiment 4 - Greedy vs Minimax (with alpha-beta pruning & action pruning in prior)
 
 <img src="img/GvsMinimaxF.png" alt="Experiment 4 Result" width="50%"/>
 
 #### Results：
-
----
 
 ### Experiment 5 - MCTS vs Minimax (with alpha-beta pruning & action pruning in prior)
 

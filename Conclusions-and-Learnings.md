@@ -12,7 +12,7 @@ The Minimax approach, updated based on the greedy approach, provided a robust ga
 
 - Balancing Short-Term and Long-Term Gains: One of the critical insights gained was an understanding and realization of the trade-off between the demand for computational efficiency in the short term versus long-term strategic planning. While Greedy Search was speed-oriented, MCTS provided longer-term strategies, and Minimax balanced both quite well, showing the need to balance both based on the stage of the game.
 
-- Adaptability in Decision-Making: The application of MCTS and dynamic depth adjustments in Minimax allowed the agent to act properly in different situations, which at least assumed flexibility within strategic reasoning, especially under such limiting conditions as limited time and unpredictability of tile distribution.
+- Adaptability in Decision-Making: The application of dynamic depth adjustments in Minimax allowed the agent to act properly in different situations, which at least assumed flexibility within strategic reasoning, especially under such limiting conditions as limited time and unpredictability of tile distribution.
 
 - Optimization Techniques for Efficiency: We have seen, from techniques like Alpha-Beta pruning to the use of preprocessing time, how optimization can increase the effective depth of search. Constrained optimization was a key ingredient in the complex state space of Azul.
 
