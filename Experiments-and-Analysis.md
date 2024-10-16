@@ -1,5 +1,5 @@
 - Objective: evaluate and compare the performance of Greedy, MCTS, and Minimax agents in Azul
-- Methods: running three agents against each other 
+- Methods: running three agents against each other, and evaluating their performance
 
 ---
 
@@ -56,4 +56,3 @@ Below are confirmations of the final Minimax (with alpha-beta pruning & action p
 <img src="img/Tournament.png" alt="Experiment 6 Result" width="50%"/>
 
 #### Results：
-
